@@ -2,14 +2,14 @@ local name = 'photoprism';
 local version = '261029';
 local upstream_source = '261029-963b58c50';
 local upstream_build = '261027-resolute';
-local platform = '26.10.02';
+local platform = '26.12.01';
 local debian = 'bookworm-slim';
 local python = '3.12-slim-bookworm';
 local go = '1.27.3';
 local playwright = 'mcr.microsoft.com/playwright:v1.48.2-jammy';
 local store_publisher = 'stable-366';
-local distro_default = 'bookworm';
-local distros = ['bookworm', 'buster'];
+local distro_default = 'trixie';
+local distros = ['trixie', 'bookworm'];
 
 local platform_image(distro) =
   'syncloud/platform-' + distro + ':' + platform;
